@@ -22742,12 +22742,12 @@
       "volume": 1373,
       "avg_volume20": 4980.05,
       "volume_ratio": 0.27570004317225727,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 31400.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-04",
@@ -23075,12 +23075,12 @@
       "volume": 102023,
       "avg_volume20": 156339.75,
       "volume_ratio": 0.6525723624350174,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 17860.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-05",
@@ -24037,12 +24037,12 @@
       "volume": 77409,
       "avg_volume20": 151735.25,
       "volume_ratio": 0.5101583185186039,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 17860.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-10",
@@ -26405,12 +26405,12 @@
       "volume": 1391,
       "avg_volume20": 3376.0,
       "volume_ratio": 0.4120260663507109,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 31400.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-24",
@@ -27998,12 +27998,12 @@
       "volume": 1281,
       "avg_volume20": 4912.1,
       "volume_ratio": 0.2607845931475336,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 31400.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-05",
@@ -30366,12 +30366,12 @@
       "volume": 77409,
       "avg_volume20": 151735.25,
       "volume_ratio": 0.5101583185186039,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 17860.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-10",
@@ -31772,12 +31772,12 @@
       "volume": 58337,
       "avg_volume20": 150194.2,
       "volume_ratio": 0.3884104712432304,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 17860.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-12",
@@ -32327,12 +32327,12 @@
       "volume": 80474,
       "avg_volume20": 146143.65,
       "volume_ratio": 0.5506499940298467,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 17860.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-14",
@@ -32697,12 +32697,12 @@
       "volume": 3862,
       "avg_volume20": 3175.45,
       "volume_ratio": 1.216205577162292,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 31400.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-18",
@@ -33733,12 +33733,12 @@
       "volume": 1391,
       "avg_volume20": 3376.0,
       "volume_ratio": 0.4120260663507109,
-      "early_state": "NO_EARLY",
-      "first_early_date": null,
-      "first_early_close": null,
+      "early_state": "PRE_EARLY",
+      "first_early_date": "2026-12-24",
+      "first_early_close": 31400.0,
       "gain_since_early_pct": null,
       "trading_days_since_early": null,
-      "early_state_reason": "EARLY 기록 없음"
+      "early_state_reason": "최초 EARLY 이전"
     },
     {
       "date": "2026-08-24",
