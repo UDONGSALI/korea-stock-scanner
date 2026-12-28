@@ -154,7 +154,7 @@
       "three_r_target": 78120.0,
       "max_position_pct_for_risk": 25.0,
       "buy_grade": "B",
-      "buy_score": 64.12,
+      "buy_score": 64.11,
       "priority_selected": false,
       "sector": "소재",
       "sector_score": 62.10526315789474,
@@ -209,7 +209,7 @@
       "three_r_target": 179428.0,
       "max_position_pct_for_risk": 25.0,
       "buy_grade": "B",
-      "buy_score": 69.37,
+      "buy_score": 69.35,
       "priority_selected": false,
       "sector": "소재",
       "sector_score": 62.10526315789474,
@@ -7099,7 +7099,13 @@
       "avg_trading_value20": 9034791798.75,
       "capture_rs_score": 90.75613382899628,
       "ranking_reason": "섹터 92 / 대장 1위 / 주봉 STRONG / ATR 7.9%",
-      "ranking_rule_version": "kangto_rank_v2"
+      "ranking_rule_version": "kangto_rank_v2",
+      "early_state": "NO_EARLY",
+      "first_early_date": null,
+      "first_early_close": null,
+      "gain_since_early_pct": null,
+      "trading_days_since_early": null,
+      "early_state_reason": "EARLY 기록 없음"
     }
   ]
 }
