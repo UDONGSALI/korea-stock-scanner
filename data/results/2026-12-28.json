@@ -6822,7 +6822,13 @@
       "avg_trading_value20": 45443840223.0,
       "capture_rs_score": 90.71933085501858,
       "ranking_reason": "섹터 58 / 대장 2위 / 주봉 STRONG / ATR 8.6%",
-      "ranking_rule_version": "kangto_rank_v2"
+      "ranking_rule_version": "kangto_rank_v2",
+      "early_state": "NO_EARLY",
+      "first_early_date": null,
+      "first_early_close": null,
+      "gain_since_early_pct": null,
+      "trading_days_since_early": null,
+      "early_state_reason": "EARLY 기록 없음"
     }
   ]
 }
